@@ -10,7 +10,7 @@ spring:
         enabled: true
       client:
         config:
-          RESOURCE-SERVICE:
+          resource-service:
             connectTimeout: 3000
             readTimeout: 5000
   datasource:
