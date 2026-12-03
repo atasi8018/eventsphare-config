@@ -8,6 +8,11 @@ spring:
     openfeing:
       circuitbreaker:
         enabled: true
+      client:
+        config:
+          RESOURCE-SERVICE:
+            connectTimeout: 3000
+            readTimeout: 5000
   datasource:
     url: jdbc:mysql://localhost:3306/Event-DB?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
     username: root
