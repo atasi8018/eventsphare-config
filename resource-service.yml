@@ -9,7 +9,7 @@ spring:
   datasource:
     url: jdbc:mysql://localhost:3306/resource-DB?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
     username: root
-    password: YOUR_DATABASE_PASSWORD
+    password: atasiMalik@12
     driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:
