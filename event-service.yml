@@ -64,6 +64,9 @@ management:
   endpoint:
     health:
       show-details: always
+  spring:
+  kafka:
+    bootstrap-servers: localhost:9092
 
 
  
